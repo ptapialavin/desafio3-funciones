@@ -1,4 +1,3 @@
-# desafio3-funciones
 # Desafío 3 - Funciones
 
 Desarrollado para **Desafío Latam 
