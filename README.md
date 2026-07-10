@@ -5,7 +5,7 @@ Desarrollado para **Desafío Latam
 ## 📋 Descripción
 
 Este desafío pone en práctica la transformación de funciones (declaración → expresión → arrow function),
-manipulación del DOM y manejo de eventos (`click` y `keydown`) usando JavaScript vanilla.
+manipulación del DOM y manejo de eventos (`click` y `keydown`) usando JavaScript.
 
 ## ✅ Requerimientos y archivos
 
