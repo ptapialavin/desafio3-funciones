@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafío - Eventos de Teclado</title>
+  </head>
+  <body>
+    <div
+      id="key"
+      style="
+        width: 200px;
+        height: 200px;
+        background-color: white;
+        border: 2px solid black;
+      "
+    ></div>
+
+    <div id="contenedor-nuevos" style="margin-top: 20px"></div>
+
+    <script>
+      let colorGlobal = "";
+
+      const keyDiv = document.getElementById("key");
+
+      const contenedorNuevos = document.getElementById("contenedor-nuevos");
+
+      function crearNuevoDiv(color) {
+        const nuevoDiv = document.createElement("div");
+        nuevoDiv.style.width = "200px";
+        nuevoDiv.style.height = "200px";
+        nuevoDiv.style.backgroundColor = color;
+        nuevoDiv.style.border = "2px solid black";
+        nuevoDiv.style.marginTop = "10px";
+
+        contenedorNuevos.appendChild(nuevoDiv);
+      }
+
+      // Escuchador de eventos de teclado
+      document.addEventListener("keydown", function (event) {
+        const tecla = event.key.toLowerCase();
+
+        if (tecla === "a") {
+          colorGlobal = "pink"; // Rosado
+          keyDiv.style.backgroundColor = colorGlobal;
+        } else if (tecla === "s") {
+          colorGlobal = "orange"; // Naranjo
+          keyDiv.style.backgroundColor = colorGlobal;
+        } else if (tecla === "d") {
+          colorGlobal = "lightblue"; // Celeste
+          keyDiv.style.backgroundColor = colorGlobal;
+        } else if (tecla === "q") {
+          crearNuevoDiv("purple"); // Morado
+        } else if (tecla === "w") {
+          crearNuevoDiv("gray"); // Gris
+        } else if (tecla === "e") {
+          crearNuevoDiv("brown"); // Café
+        }
+      });
+    </script>
+  </body>
+</html>
