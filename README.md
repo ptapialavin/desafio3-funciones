@@ -1,6 +1,8 @@
 # Desafío 3 - Funciones
 
-Desarrollado para **Desafío Latam 
+Desarrollado para el curso de Desafío Latam en Desarrollo Web Fulstack
+Autor: Patricio Tapia L
+Link: https://ptapialavin.github.io/desafio3-funciones/  
 
 ## 📋 Descripción
 
